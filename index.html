@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cauculadora com Diferentes Declarações de Variáveis</title>
+    <script src="script2.js"></script>
+</head>
+<body>
+    <!-- Título da página -->
+     <h2>Calculadora com Diferentes Declarações DE Variáveis</h2>
+
+    <!-- Formulário para entrada dos números -->
+
+    <form action="" method="">
+        <label>Número 1:</label>
+        <input type="number" name="num1" id="num1" required><br>
+
+        <label>Número 2:</label>
+        <input type="number" id="num2" name="num2" required><br>
+
+        <!-- Botões para caucular usando diferentes declarações -->
+        <button type="button" onclick="calcularComVar()">Somar com Var</button>
+        <button type="button" onclick="calcularComLet()">Somar com Let</button>
+        <button type="button" onclick="calcularComConst()">Somar com const</button>                
+    </form>
+
+    <!-- Parágrafo para exibir o resultado -->
+    <p id="resultado"></p>
+</body>
+</html>
